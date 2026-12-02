@@ -5,6 +5,7 @@ var projectIds = [
   "CryptoDB",
   "FungiDB",
   "GiardiaDB",
+  "HelminthDB",
   "MicrosporidiaDB",
   "PiroplasmaDB",
   "PlasmoDB",
